@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>replit</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+  <script src="https://aframe.io/releases/1.6.0/aframe.min.js"> </script>
+  <script src="https://unpkg.com/aframe-look-at-component@0.8.0/dist/aframe-look-at-component.min.js"></script>
+</head>
+
+<body>
+  <a-scene> 
+    <a-sky color="#87CEEB""></a-sky>
+    <a-plane color = "green" position = "0 0 0" rotation = "-90 0 0" width = "150" height = "150"></a-plane>
+    <a-plane color = "rgb(184, 172, 143)" position = "0 .01 0" rotation = "-90 0 0" width = "10" height = "22"></a-plane>
+    <a-cylinder color = "light brown" radius = ".0625" height = "2.3" position = "-.25 0 11"> </a-cylinder>
+    <a-cylinder color = "light brown" radius = ".0625" height = "2.3" position = "0 0 11"></a-cylinder>
+    <a-cylinder color = "light brown" radius = ".0625" height = "2.3" position = ".25 0 11"></a-cylinder>
+    <a-cylinder color = "light brown" radius = ".0625" height = "2.3" position = "-.25 0 -11"> </a-cylinder>
+    <a-cylinder color = "light brown" radius = ".0625" height = "2.3" position = "0 0 -11"></a-cylinder>
+    <a-cylinder color = "light brown" radius = ".0625" height = "2.3" position = ".25 0 -11"></a-cylinder>
+    <a-entity line="start: -5 .02 7; end: 5 .02 7; color: white"> </a-entity>
+    <a-entity line="start: -5 .02 -7; end: 5 .02 -7; color: white"> </a-entity>
+    <a-entity line="start: -3.9 .02 7; end: -3.9 .02 11; color: white"> </a-entity>
+    <a-entity line="start: 3.9 .02 7; end: 3.9 .02 11; color: white"> </a-entity>
+    <a-entity line="start: -3.9 .02 -7; end: -3.9 .02 -11; color: white"> </a-entity>
+    <a-entity line="start: 3.9 .02 -7; end: 3.9 .02 -11; color: white"> </a-entity>
+    <a-ring radius-outer="30" radius-inner="29.9" rotation="-90 0 0" position = "0 .01 0"></a-ring>
+    <a-ring radius-outer="60" radius-inner="59.9" rotation="-90 0 0" position = "0 .01 0"></a-ring>
+    <a-sphere radius=".25" position="0 2 15"> </a-sphere>
+    <a-text value="Wicket-Keeper" position="0 2.5 15" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+    <a-sphere radius=".25" position="1.5 2 -11"> </a-sphere>
+    <a-text value="Bowler" position="1.5 2.5 -11" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+    <a-sphere radius=".25" position="2 2 14.5"> </a-sphere>
+    <a-text value="Slips" position="2 2.5 14.5" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+    <a-sphere radius=".25" position="17 2 7"> </a-sphere>
+    <a-text value="Point" position="17 2.5 7" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+    <a-sphere radius=".25" position="-17 2 7"> </a-sphere>
+    <a-text value="Square Leg" position="-17 2.5 7" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+    <a-sphere radius=".25" position="16 2 -1"> </a-sphere>
+    <a-text value="Covers" position="16 2.5 -1" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+    <a-sphere radius=".25" position="13 2 -11"> </a-sphere>
+    <a-text value="Extra Cover" position="13 2.5 -11" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+    <a-sphere radius=".25" position="7 2 -18"> </a-sphere>
+    <a-text value="Mid Off" position="7 2.5 -18" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+    <a-sphere radius=".25" position="-14.5 2 -6"> </a-sphere>
+    <a-text value="Mid-Wicket" position="-14.5 2.5 -6" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+    <a-sphere radius=".25" position="-7 2 -18"> </a-sphere>
+    <a-text value="Mid On" position="-7 2.5 -18" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+    <a-sphere radius=".25" position="-12 2 16"> </a-sphere>
+    <a-text value="Fine Leg" position="-12 2.5 16" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+    <a-sphere radius=".25" position="6 2 13"> </a-sphere>
+    <a-text value="Gully" position="6 2.5 13" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+    <a-sphere radius=".25" position="47 2 7"> </a-sphere>
+    <a-text value="Deep Point" position="47 2.5 7" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+    <a-sphere radius=".25" position="-47 2 7"> </a-sphere>
+    <a-text value="Deep Square Leg" position="-47 2.5 7" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+    <a-sphere radius=".25" position="7 2 -48"> </a-sphere>
+    <a-text value="Long Off" position="7 2.5 -48" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+    <a-sphere radius=".25" position="-7 2 -48"> </a-sphere>
+    <a-text value="Long On" position="-7 2.5 -48" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+    <a-sphere radius=".25" position="46 2 -15"> </a-sphere>
+    <a-text value="Deep Covers" position="46 2.5 -15" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+    <a-sphere radius=".25" position="43 2 -41"> </a-sphere>
+    <a-text value="Deep Extra Cover" position="43 2.5 -41" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+    <a-sphere radius=".25" position="-44.5 2 -21"> </a-sphere>
+    <a-text value="Deep Mid-Wicket" position="-44.5 2.5 -21" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+    <a-sphere radius=".25" position="-32.5 2 -35"> </a-sphere>
+    <a-text value="Cow Corner" position="-32.5 2.5 -35" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+    <a-sphere radius=".25" position="-27 2 31"> </a-sphere>
+    <a-text value="Deep Fine Leg" position="-27 2.5 31" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+    <a-sphere radius=".25" position="15 2 27"> </a-sphere>
+    <a-text value="Third Man" position="15 2.5 27" color="black" align="center" material="side: double" look-at="[camera]" width="10"></a-text>
+  </a-scene>
+  <script src="script.js"></script>
+</body>
+
+</html>
